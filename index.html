@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamiltalks English - Real Conversations. Real Thoughts.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="animated-bg">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+
+    <div id="particles-js"></div>
+
+<header>
+    <nav class="nav-container">
+        <div class="nav-left">
+            <div class="logo">POD<span class="accent-text">CAST</span></div>
+            <a href="#subscribe" class="subscribe-link"><span class="live-dot"></span>Subscribe</a>
+        </div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#episodes">Episodes</a></li>
+                <li><a href="#about">About</a></li>
+                <div class="nav-underline"></div> </ul>
+        </div>
+    </nav>
+</header>
+<main>
+
+<section id="hero">
+    <div class="mesh-gradient-bg"></div>
+    <div class="hero-content">
+        <h1 class="main-title">Real Conversations.<br><span class="gradient-text">Real Thoughts.</span></h1>
+        <div class="hero-btn-container">
+            <button class="prime-btn" onclick="document.getElementById('episodes').scrollIntoView({behavior: 'smooth'})">
+                <div class="btn-glow"></div>
+                <span class="play-icon">▶</span> Watch My Podcast
+            </button>
+        </div>
+    </div>
+</section>
+
+<section id="episodes">
+    <h2 class="section-label">𝙻𝚊𝚝𝚎𝚜𝚝 𝙲𝚘𝚗𝚝𝚎𝚗𝚝</h2>
+    <div class="episode-grid" id="dynamic-grid">
+        </div>
+</section>
+   
+
+
+<section id="about">
+    <div class="about-wrapper">
+        <div class="about-glass">
+            <div class="about-image">
+                <div class="mic-glow-effect">🎙️</div>
+            </div>
+            <div class="about-text">
+                <h2 class="gradient-text">Beyond the Mic</h2>
+                <p>We don't just talk; we dissect the human experience.
+                 From the psychology of motivation to the raw truth of life's hurdles, this podcast is your weekly dose of clarity in a noisy world.</p>
+                <div class="topics-tags">
+                    <span> #𝙼𝚒𝚗𝚍𝚜𝚎𝚝</span><span> #𝚂𝚞𝚌𝚌𝚎𝚜𝚜</span><span>   #𝚁𝚎𝚊𝚕𝚂𝚝𝚘𝚛𝚒𝚎𝚜</span><span>  #𝙶𝚛𝚘𝚠𝚝𝚑</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>                     
+
+<section id="subscribe">
+    <div class="sub-card">
+        <div class="sub-content">
+            <h2>Join the Community</h2>
+            <p>Get notified the second a new episode drops. No spam, just value.</p>
+            <div class="sub-form">
+    <a href="https://www.youtube.com/@Tamiltalks_English_Thoughts" target="_blank" class="sub-btn">
+        Subscribe on YouTube
+    </a>
+</div>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tamiltalks English. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="iframe-container">
+                <iframe id="videoPlayer" width="560" height="315" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://kit.fontawesome.com/your-font-awesome-kit-id.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
